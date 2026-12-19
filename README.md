@@ -213,6 +213,16 @@ Blockchain Developer • Smart Contract Engineer • Software Developer
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=fathiaomar&theme=react-dark&bg_color=0d1117&color=08f7fe&line=ff2e63&point=ffffff&area=true&hide_border=true"/>
 </p>
+
+## 📊 GitHub & LeetCode Stats
+
+<p align="center">
+  <a href="https://leetcode.com/u/fathia-omar/">
+    <img src="https://leetcard.jacoblin.cool/fathia-omar?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
+  </a>
+</p>
+
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/fathiasafio/fathiasafio/blob/output/pacman-contribution-graph-dark.svg">
